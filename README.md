@@ -37,4 +37,4 @@ My daily tools are **VS Code, Postman, Bruno and Chrome DevTools**.
 ### 📫 Reach Me
 
 - Email: mlabishek22@gmail.com
-- LinkedIn: [your LinkedIn link here]
+- LinkedIn: https://www.linkedin.com/in/abishek-ml-344203230/

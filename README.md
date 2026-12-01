@@ -28,10 +28,6 @@ My daily tools are **VS Code, Postman, Bruno and Chrome DevTools**.
 - Strengthening my JavaScript, TypeScript and system design fundamentals
 - Putting my side projects on GitHub (coming soon)
 
-### 📌 Projects
-
-I'm adding my projects here: a Weather App, a Music Player and a Snake Game. Check the pinned repositories.
-
 ### 🎵 Fun Facts
 
 - I produce music in my free time
